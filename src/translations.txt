@@ -1,0 +1,336 @@
+# MMDD|SHIP|English.  Hand-translated by Claude from Dutch, Spanish and French. [ ] = my gloss or doubt.
+0101|VERGENOEGEN|Two enslaved women died.
+0102|VERGENOEGEN|Four enslaved men died.
+0105|VERGENOEGEN|Two enslaved men died. Depth 26 feet, fine sand with small stones.
+0106|VERGENOEGEN|Could not see the land for the dark sky; later it cleared. Anchored in 16 feet, mud.
+0107|VERGENOEGEN|The sailor Jacob Tiel died. Saw land through the squalls; went in closer and anchored again in 6 feet, soft bottom.
+0102|VEERE|The passenger Philip Meyer, of Danzig, died.
+0121|GOEDE TROUW|Cleaned between decks.
+0122|GOEDE TROUW|Ship pitching heavily.
+0123|GOEDE TROUW|Held ship's council.
+0124|GOEDE TROUW|Gave the crew mutton soup. Loaded the guns.
+0125|GOEDE TROUW|Ship's council on the sick: 24 unfit. Used the ventilator. Ship rolling heavily at times.
+0126|GOEDE TROUW|Ship pitching heavily.
+0129|GOEDE TROUW|Under-carpenter Ernst Millo, of Rotterdam, died. Saw a terrible red sky in the evening.
+0129|UNIE|Had strong northern lights.
+0130|LA DESCUBIERTA Y ATREVIDA|Surveying the island of Chiloé.
+0131|GOEDE TROUW|Gave the crew mutton soup.
+0201|GOEDE TROUW|20 unfit. Turned the powder and cartridges.
+0202|GOEDE TROUW|Gave the crew their cheese ration.
+0203|GOEDE TROUW|Gave out half a month's rations. Shortened sail so as not to miss the latitude of Porto Santo before daylight.
+0203|SAN CARLOS|Bound for Nootka, then Prince William Sound and Cook Inlet, to look for Russian settlements. Set sail in the night.
+0207|LA DESCUBIERTA Y ATREVIDA|A forest with a great deal of firewood.
+0208|GOEDE TROUW|32 unfit.
+0209|UNIE|Soldier number 5 died.
+0209|LA DESCUBIERTA Y ATREVIDA|Three lieutenants left for the city of Castro, old capital of this island, to look through some papers in its archive.
+0210|GOEDE TROUW|Died: the sailor Jacob Poulusze, of Holstein, and the soldier Bernardis Zwart, of Menen. Neither left any possessions.
+0215|GOEDE TROUW|34 sick.
+0218|SAN CARLOS|The commander decides to leave the sloop Princesa Real behind for being so slow.
+0219|SAN CARLOS|Nothing new.
+0220|LA LIEBRE|Sighted a three-masted vessel a long way off.
+0301|GOEDE TROUW|The sailor I. Gerrits, of Middelburg, died, leaving nothing. 46 sick.
+0302|UNIE|Saw a land bird.
+0304|UNIE|Saw 2 land birds.
+0305|LA ATREVIDA|Sighted land at two in the afternoon, in a clear patch to the east.
+0308|GOEDE TROUW|31 sick.
+0308|UNIE|Hoisted the flag for the birthday of the Prince of Orange and Nassau. Saw a ship to the north-north-east. Fired 21 salutes.
+0312|LA LIEBRE|Sighted a French brigantine, out of the Guinea coast, bound for Bengal.
+0314|GOEDE TROUW|Died: the soldier W. Eyghold, of Kreewitz, and the sailor I. du Pon, of Ostend. Both left nothing.
+0315|GOEDE TROUW|41 sick.
+0315|SAN CARLOS|On a heavy roll of the ship, a soldier of the garrison falls into the water. They cannot save him.
+0320|UNIE|Clapped a soldier in irons for drunkenness.
+0321|UNIE|Saw a gannet.
+0322|GOEDE TROUW|The sailor Cornelis Abraham, of Uiland [?], died, leaving nothing. 38 sick.
+0324|GOEDE TROUW|Saw 1 tropicbird, 1 little land bird and 1 little shore gull.
+0324|SAN CARLOS|Made the coast north of the port of Nootka.
+0325|GOEDE TROUW|Do not see Trinidad.
+0328|GOEDE TROUW|The soldier Andries Crause, of Dalemburg, died, leaving nothing.
+0329|GOEDE TROUW|Saw 2 little shore gulls. 30 sick.
+0329|UNIE|Saw shore gulls at sunrise.
+0331|VEERE|The young sailor Cornelis van der Lely, of Beverwijk, died.
+0401|SAN CARLOS|Anchored off Nootka; a strong south-east storm comes in and will not let them make sail.
+0402|SAN CARLOS|Still at anchor, holding on through the storm.
+0402|GOEDE TROUW|Still sick men.
+0404|SAN CARLOS|Got into the port of Nootka. Lost 2 anchors, and the boat to a violent sea.
+0405|GOEDE TROUW|33 sick.
+0412|GOEDE TROUW|Corporal Athanase le Duc, of the Meuron regiment, died; inventoried his belongings. 41 sick. Ship pitched heavily.
+0412|UNIE|The soldier Franciscus Antwapen died. Held council on the condition of the sick soldiers.
+0413|GOEDE TROUW|Saw little shore gulls.
+0415|GOEDE TROUW|Died: quartermaster Christiaan Fontyn, of Stettin; inventoried his belongings. Died: the soldier Willem Hoers, of Breda, leaving nothing.
+0416|GOEDE TROUW|Appointed a new quartermaster: the sailor Jan Maurits.
+0416|UNIE|Saw fire in the water [sea-glow], first watch.
+0417|GOEDE TROUW|Saw 1 right whale. Ship pitched heavily.
+0418|UNIE|Saw fire in the water.
+0419|GOEDE TROUW|Saw 1 "trumpet" drifting [Cape kelp: land is near]. 50 sick.
+0419|UNIE|Saw a change in the water.
+0420|GOEDE TROUW|Saw gannets. Could not make out the land for the hazy air.
+0420|UNIE|Saw small white shore gulls.
+0421|UNIE|Saw a "kokshen" [a bird] at sunrise, and several shore gulls. Strong fire in the water.
+0422|FRANKENDAAL|To sea in the morning with 50 or 60 ships, Greenlanders and Baltic traders.
+0423|FRANKENDAAL|Took a reef in our topsails.
+0424|FRANKENDAAL|Last reef in the topsails.
+0425|UNIE|Strong fire in the water. Saw a multitude of shore gulls.
+0426|FRANKENDAAL|Caught cod.
+0426|UNIE|Saw a multitude of shore gulls, and a gannet.
+0427|UNIE|The sailor H. J. van Latena died.
+0428|EL CORTES|Eclipse of the moon.
+0428|UNIE|Had an eclipse of the moon in the first watch, which we saw darken entirely. Saw several gannets.
+0502|EENSGEZINDHEID|Klaas Poortman died.
+0502|HOOP|Hear much brash ice.
+0503|FRANKENDAAL|Shook a reef out of the fore-topsail. Shared out our harpoons.
+0504|HOOP|Come to the ice.
+0506|HOOP|Come up against the fast edge of the ice. 9 ships.
+0506|FRANKENDAAL|Shook the reefs out of the fore-topsail.
+0507|FRANKENDAAL|Came to the ice.
+0508|FRANKENDAAL|Coiled lines into our 6 boats and shared out oars and lances.
+0509|FRANKENDAAL|A few more strips of ice.
+0512|FRANKENDAAL|Saw a whale and a narwhal ["a unicorn"].
+0514|FRANKENDAAL|Saw 30 ships.
+0515|HOOP|See whale.
+0515|FRANKENDAAL|Saw 50 ships.
+0516|FRANKENDAAL|It is freezing hard.
+0517|HOOP|See whale.
+0518|HOOP|Catch 2 whales, one with baleen of 6½ feet and one of 5½.
+0519|HOOP|See whale.
+0520|FRANKENDAAL|Saw 100 ships.
+0521|HOOP|See no whale.
+0524|SAN CARLOS|Sighted the coast of Prince William Sound and anchored there this afternoon, having seen no other vessel in the whole passage.
+0525|HOOP|Narwhals ["unicorns"].
+0527|HOOP|No whale. 30 ships, mostly English.
+0528|HOOP|Whale.
+0529|HOOP|Have broken a little harbour in the bay ice, so as to be less troubled by the pressing.
+0531|UNIE|9 sailors sick.
+0601|HOOP|No whale.
+0602|HOOP|See no whale.
+0602|FRANKENDAAL|Saw a single bear walking. Rudder taken out; the ship lifted a good half foot.
+0603|FRANKENDAAL|Shot a bear.
+0603|SAN CARLOS|Takes possession at the bay of Córdova.
+0605|HOOP|No whale.
+0606|HOOP|See whale.
+0607|FRANKENDAAL|Shot another bear. Also saw a sleeping whale and went to it with 2 boats, but the fish was woken by the birds, and we had no luck.
+0607|HOOP|See whale.
+0608|FRANKENDAAL|Uncle Pieter Mooij aboard.
+0609|HOOP|Catch third whale.
+0610|FRANKENDAAL|Came into a great open space; we think it the parting of the east and west ice.
+0611|UNIE|Strong fire in the water.
+0612|HOOP|No whale.
+0612|SAN CARLOS|Finds a "volcano of snow" of some size, with the rare peculiarity of standing at the level of the sea. As the sun neared the meridian it threw out from its centre, with a crashing noise like thunder, pieces of snow the size of a ship's launch and larger, like a bomb from a mortar; and as the sun went down these effects slowed.
+0613|HOOP|See whale.
+0614|UNIE|12 of the crew sick.
+0615|HOOP|No whale. Pieter Beesemer had not profited yet either.
+0617|HOOP|No whale.
+0617|UNIE|Saw a tropicbird at sunrise. The soldier Bonnet Pettieux died.
+0618|UNIE|The sailor Evert Thomassen, from Norway, died.
+0619|UNIE|Many land birds, and fish about the ship. Saw a "roos" [literally, a rose].
+0620|HOOP|No whale.
+0621|UNIE|10 of the crew sick.
+0624|FRANKENDAAL|Pieter Mooij sailed along with us.
+0625|HOOP|See whale.
+0627|HOOP|See whale.
+0627|FRANKENDAAL|Pieter Mooij aboard.
+0628|HOOP|See whale.
+0629|HOOP|Commander Simon Hogerzeijl catches a fish [a whale].
+0630|HOOP|See whale.
+0630|UNIE|Many birds, and fish about the ship.
+0701|HOOP|See whale.
+0702|UNIE|Saw a gannet.
+0703|UNIE|Heavy pitching, the sea from ahead.
+0705|FRANKENDAAL|Went into partnership with my uncle Pieter Mooij until the 10th of this month.
+0705|SAN CARLOS|Another Russian house, larger, with a stockade around it: the local people had killed three Russians in an attack a few days before.
+0707|HOOP|Adriaan de Groot; going in together.
+0710|HOOP|No whale.
+0710|FRANKENDAAL|Went north along the coast. Renewed our partnership.
+0711|HOOP|Extended the partnership with Commander de Groot to 14 July.
+0712|UNIE|Chief cooper Jan Christiaanse died. 19 men sick.
+0713|UNIE|[Died:] the sailor Cornelis van Aarhuis, and provost Kasper Hendrik Reijnhart.
+0714|HOOP|No whale. Come into open sea.
+0714|UNIE|Appointed a provost.
+0715|HOOP|Sailed back in, iceward. Extended the partnership to the 18th.
+0716|HOOP|No whale.
+0716|FRANKENDAAL|The North Bay lay full of great ice, and fields and floes against the Bad Corner too.
+0717|HOOP|Come into open sea. A. de Groot sailed away south.
+0718|UNIE|Saw a change in the water.
+0719|UNIE|Saw a multitude of sea snakes.
+0720|HOOP|The ice is sometimes in sight from the deck.
+0720|VERGENOEGEN|Passed the town of Vlissingen at midday. At anchor off Rammekens.
+0722|HOOP|Begin the voyage home.
+0724|SAN CARLOS|Received, by an Indigenous messenger, a letter written in English from the commander of a Russian warship.
+0727|FRANKENDAAL|Pieter Mooij, Cornelis Riekers and we, out of the bay.
+0802|FRANKENDAAL|Sent 2 boats to the North Bay.
+0803|FRANKENDAAL|Boat had been to the Zeelanders' Lookout.
+0804|FRANKENDAAL|Boat brought back nothing but some salad.
+0808|FRANKENDAAL|Boat had seen fish [whales] near the Vogelsang.
+0810|FRANKENDAAL|Weighed anchor and steered out of the bay.
+0813|HAVICK|The sailor H. J. Smit died, the first since leaving home. Buried on the little island Dwars-in-de-Weg ["Right-in-the-Way"].
+0815|FRANKENDAAL|Set our course for the fatherland. God grant us a safe voyage.
+0815|SAN CARLOS|At Kodiak: a Russian settlement with a school, where young local people are taught to read and write Russian. Learns that a Russian warship came through in July; its commander is an Englishman who had sailed with Cook.
+0816|SAN CARLOS|Having learned all there was to learn about the Russians, sets sail.
+0818|FRANKENDAAL|Hove to for a strip of ice.
+0819|FRANKENDAAL|Passed a few last packs of ice.
+0822|FRANKENDAAL|Another reef in the fore-topsail; furled the mizzen topsail.
+0824|SAN CARLOS|Fifty leagues off, no sight of the sun since departure, and a great fog that will not lift. Gives up exploring and steers straight for Nootka.
+0830|FRANKENDAAL|At 4 o'clock we came safely in, beside my uncle Pieter Mooij. Anchored, and thanked God for a safe voyage.
+0901|SAN CARLOS|Storm off Nootka. Food for only 18 days, just bread and beans, and those spoiled. Decides to run for Monterey.
+0904|EL AGUILA|Spoke with a ship about the news from Europe.
+0914|SAN CARLOS|Anchors safely. Has biscuit made for both ships.
+0914|LA CAPRICIENSE|Left the Isle of Aix.
+0925|ZWAAN|Saluted with cannon, and were thanked in kind.
+0925|YSTROOM|Mustered 71 seafarers, 25 Chinese and 3 craftsmen. Two directors of the Company came aboard to send us off. Took in the cargo of coin: 87 chests. Saluted the gentlemen with 5 guns, and were thanked with 5.
+0926|YSTROOM|Shifted some goods aft to trim her by the stern. Set the boat on deck.
+0927|YSTROOM|Hauled the small boat aboard and put everything in order.
+0928|YSTROOM|17 more seafarers aboard, with their baggage. Quartered the crew in watches and messes.
+0929|YSTROOM|Drilled the crew. In the evening received a few more Europeans and one Chinese man from the hospital at Rammekens.
+0930|YSTROOM|Could undertake nothing for the thick weather.
+1001|YSTROOM|Mustered the crew: 7 absent. In all, 123 heads. Gin for the crew three times a day.
+1002|YSTROOM|Gave the crew meat.
+1004|YSTROOM|Sails, bread room and hold all dry and well.
+1005|ZWAAN|Strong fire in the water.
+1006|YSTROOM|Hauled chests and bunks on deck and cleaned below; sprinkled vinegar.
+1006|ZWAAN|The ship heaved and pitched heavily in the high sea.
+1008|YSTROOM|Unbent the anchor cables.
+1009|YSTROOM|Stowed and lashed the anchors at the bow.
+1009|ZWAAN|Ship pitched heavily in the high sea.
+1010|YSTROOM|Held ship's prayers. Airing daily with the windsail.
+1011|YSTROOM|Cleaned ship and aired below. Found all well.
+1012|YSTROOM|A Chinese man named Ou died. Committed him to the sea.
+1013|YSTROOM|Several pigs died of the cold and bad weather.
+1014|YSTROOM|Several of the animals died, of cold and so on.
+1015|YSTROOM|Weekly council on the sick: 8 unfit, mostly with fever. Turned the powder.
+1016|YSTROOM|Hauled up chests and hammocks and cleaned below.
+1017|YSTROOM|Held ship's prayers.
+1017|ZWAAN|They had 20 unfit aboard.
+1018|YSTROOM|Strong fire in the water. A cask of water found nearly empty.
+1018|ZWAAN|Ship pitched heavily.
+1019|YSTROOM|Reefed the topsails, battened the hatches, set the carpenters caulking.
+1020|YSTROOM|Lay to under the mainsail. The sea wild and breaking.
+1021|YSTROOM|Caught rainwater for the animals.
+1022|YSTROOM|14 days' rations to the crew. 6 unfit: 5 with fever, 1 with scurvy.
+1023|YSTROOM|Several of the animals died. Set the carpenters caulking the seams.
+1024|YSTROOM|The gaff broke, a third from the end.
+1024|ZWAAN|Passed the Tropic of Cancer.
+1025|YSTROOM|Only beer to be had. Rolled violently; the seams working on both sides. The water at the pumps is black with coal.
+1025|ZWAAN|Ship laboured heavily.
+1026|YSTROOM|Had the carpenters make a new gaff from a spare spar.
+1026|ZWAAN|Strong fire in the water.
+1027|YSTROOM|New gaff up. Much coal coming up at the pump.
+1028|YSTROOM|The main topsail tore from bottom to top; bent a new one and saved the rags. Found 2 bad leaks forward, but could do nothing about them for the angry sea. Pumping every hour.
+1028|ZWAAN|Strong fire in the water.
+1029|YSTROOM|Pumping continually. Kept to little sail, for the ship's ease.
+1029|ZWAAN|Strong fire in the water.
+1030|YSTROOM|Found the whole bow standing open. Set the carpenters to closing it. The leaks are all above the waterline: no water comes in now. Slaughtered 4 sheep.
+1030|ZWAAN|15 sick aboard.
+1031|YSTROOM|Fresh food for the crew. Held prayers. Shortened sail, to pass the latitude of Madeira by daylight.
+1101|YSTROOM|Full sail at first light. At sunrise nothing to be seen from the masthead. 3 wet sails in the sail locker.
+1102|YSTROOM|Saw some land birds. Aired the wet sails.
+1103|YSTROOM|Cleaned below. Smoked it with gunpowder and sprinkled vinegar.
+1104|YSTROOM|Mended the torn main topsail.
+1105|YSTROOM|6 unfit, with fevers and scurvy. Resolved to give the crew sauerkraut and samphire twice a week. Took off the new main topsail and put the mended one back.
+1106|YSTROOM|Cleaned ship. The carpenters at work on the awning.
+1106|ZWAAN|They had 15 sick.
+1107|YSTROOM|Held ship's prayers.
+1108|CANDIA|Gave out "gobbyjak".
+1108|YSTROOM|Found various things missing, and less than the stores book says.
+1108|ZWAAN|A young sailor called Augasti Antof, of Papenburg, was lost by accident.
+1110|CANDIA|Mouldy bread.
+1110|YSTROOM|Sail locker and bread room still dry. Tarred the gaff.
+1111|YSTROOM|Strong fire in the water all night. Aired the signal flags.
+1112|YSTROOM|8 unfit with fever, 2 with scurvy. The sailmaker, Pieter Roosenhout, put in irons for rowdiness and drunkenness.
+1113|YSTROOM|Saw a right whale and 2 "mallefijten" [seabirds]. Voted unanimously not to stop at Santiago but to go on. The sailmaker was let out of irons.
+1113|CANDIA|Chased and hailed a Swede on his way to Gothenburg. Asked him to have us mentioned in the newspapers.
+1114|YSTROOM|Strong fire in the water. Many flying fish. Held prayers.
+1114|ZWAAN|Had 16 sick.
+1115|YSTROOM|Strong fire in the water. Many birds and flying fish.
+1116|YSTROOM|Saw a tropicbird, and then a white tropicbird. On opening the sauerkraut barrels, found it was all samphire. So the crew are getting that.
+1117|YSTROOM|Strong fire in the water. A few birds. A squall of thunder, lightning and rain at 9.
+1118|YSTROOM|Set sail as occasion allowed.
+1119|YSTROOM|Half a month's rations. 6 unfit, 1 of them very weak. Smoked with powder and sprinkled vinegar.
+1120|YSTROOM|Drifted mostly without steerage. Saw many fish. Held prayers. Very hot in the afternoon.
+1120|ZWAAN|Had 20 sick.
+1121|YSTROOM|Drifted without steerage. Held prayers. Gave out flour.
+1122|YSTROOM|Drifted without steerage. Caught a shark.
+1123|YSTROOM|Gave the crew samphire. Carpenters caulking outboard.
+1123|ZWAAN|Strong fire in the water.
+1124|CANDIA|Council on the unfit and the state of the crew.
+1124|GOUVERNEUR GENERAAL DE KLERK|Died: the sailor Adriaan van … [the rest is not recorded]
+1124|YSTROOM|Drifted mostly without steerage. Shared out 29 cheeses.
+1124|ZWAAN|Ship pitched heavily.
+1125|GOUVERNEUR GENERAAL DE KLERK|Died: Abram Janse. 15 sick aboard.
+1125|YSTROOM|Drifted mostly without steerage. Carpenters caulking.
+1126|CANDIA|Passed the Tropic of Cancer.
+1126|YSTROOM|Drifted mostly without steerage. 7 unfit, most on the mend.
+1127|CANDIA|Cleaned ship.
+1127|YSTROOM|Sail locker and bread room dry.
+1127|ZWAAN|Had 22 sick, most of them with dysentery.
+1128|YSTROOM|Had a waterspout close by the ship.
+1129|CANDIA|Various birds. Strong fire in the water.
+1129|YSTROOM|Drifted mostly without steerage. Carpenters caulking.
+1129|ZWAAN|Ship pitched heavily.
+1130|YSTROOM|Saw a right whale. Caught a little water for the animals. Found a rotten plank and let in a new piece.
+1201|CANDIA|Saw an owl.
+1201|GOUVERNEUR GENERAAL DE KLERK|Died: Jacob Jacobse.
+1201|YSTROOM|Saw birds: 2 wild ducks, a crane and a grey heron.
+1202|CANDIA|Gave out flour and mustard. The portholes open every day.
+1202|GOUVERNEUR GENERAAL DE KLERK|Died: the sailor Henrik Smith, of London.
+1202|ZWAAN|Saw several birds, and a great many fish about the ship.
+1203|YSTROOM|Half a month's rations. 5 unfit, most on the mend.
+1204|CANDIA|Cleaned ship.
+1204|YSTROOM|Saw in the first dog watch a great ball of fire pass from east to west, very nearly the size of the full moon. Many fish by the ship.
+1204|ZWAAN|Several birds, and many fish by the ship. 22 sick.
+1205|CANDIA|10 small measures of drinking water for the crew.
+1205|GOUVERNEUR GENERAAL DE KLERK|Died: the sailor Pieter van Lindeboom.
+1205|YSTROOM|A Chinese man named Torjours died. Committed his body to the sea at 7 o'clock. Held ship's prayers.
+1205|ZWAAN|Saw many white gulls and scissor-birds.
+1206|CANDIA|Strong sea-glow. Got the fire pump ready.
+1206|GOUVERNEUR GENERAAL DE KLERK|Died: the sailor Jan Boet van … [the rest is not recorded]
+1206|YSTROOM|Many fish by the ship. Drifted mostly without steerage.
+1206|ZWAAN|The soldier Cornelis Rubener Hinsorghfeld died.
+1207|GOUVERNEUR GENERAAL DE KLERK|Died: the sailor Willem Willemse Smith van … [the rest is not recorded]
+1207|YSTROOM|Gave the crew samphire.
+1208|CANDIA|Ship pitching heavily.
+1208|YSTROOM|Carpenters caulking outboard.
+1208|ZWAAN|Many birds, and fish by the ship. Caulking.
+1209|YSTROOM|Many fish by the ship.
+1210|YSTROOM|7 unfit. Hold, sails and bread all still well. Turned the powder.
+1211|YSTROOM|Cleaned below. Smoked it with gunpowder and juniper berries, and sprinkled vinegar.
+1212|YSTROOM|Caught many fish. Saw 3 wild ducks and other land birds. The carpenters have finished caulking all the way round.
+1212|ZWAAN|The soldier Rebenstrijp, of Zellen, died.
+1213|YSTROOM|Thunder and lightning all round. Cleaned the deck. Caught 2 half-casks of rain.
+1214|CANDIA|Fresh food for the crew.
+1214|YSTROOM|Shifting winds, squally. Gave out flour.
+1215|CANDIA|Caught a quail. Council on the crew and the sick: 4 unfit, but nothing serious. Shared out a hogshead of beer.
+1215|YSTROOM|Had sperm whales by the ship.
+1216|YSTROOM|Put 2 Chinese men in irons for fighting. A little rain.
+1217|CANDIA|2 storks by the ship. 1 sets itself down on the ship.
+1217|YSTROOM|Drizzle; thunder and lightning all round. Saw many birds. 6 unfit. All well below.
+1218|YSTROOM|Rolling heavily. Caught a good deal of rainwater. The two Chinese men were let out of irons.
+1218|ZWAAN|Died: the soldiers Jacob Schut, of Itzingen, and François Albrecht, of Falkenburg; Jan Petten, of Harderwijk.
+1219|YSTROOM|Porpoises by the ship. Fresh food for the crew. A waterspout close by; took in sail. Held prayers.
+1220|CANDIA|Many birds. The windsail goes up every day.
+1220|YSTROOM|Squalls. The ship labours hard in the high swell.
+1220|ZWAAN|The soldier Johannes Loover, of Venlo, died.
+1221|YSTROOM|Gave the crew samphire. Saw a scissor-bird.
+1221|ZWAAN|The sailor "?", of Danzig, died. [The transcriber could not read his name.]
+1222|GOUVERNEUR GENERAAL DE KLERK|Died: a sailor.
+1222|YSTROOM|Strong rippling of the current. Carpenters caulking.
+1223|GOUVERNEUR GENERAAL DE KLERK|Died: a sailor.
+1224|CANDIA|Two ships, one under a Portuguese flag and one under an Imperial flag. They board one another. We make everything ready.
+1224|YSTROOM|Many fish by the ship; caught one of 90 pounds. The water looks very pale. 120 fathoms of line, no bottom.
+1224|ZWAAN|Missing: the soldier Hermanus Wolff, of Fremondsdorf.
+1225|CANDIA|Scissor-birds.
+1225|YSTROOM|Many fish. Caught a shark with 8 young inside her, 13 or 14 inches long. Cleaned below with powder smoke, juniper and vinegar.
+1226|CANDIA|Double lookouts.
+1226|YSTROOM|Held prayers. "Were, with the help of the Lord above, past the Line." Strong fire in the water at night.
+1227|YSTROOM|Saw some "muuken" [?].
+1228|CANDIA|Many birds and fish; Portuguese men-of-war.
+1228|YSTROOM|Squally. Samphire for the crew. Strong fire in the water at night.
+1229|CANDIA|Several birds and many fish. Extra wine.
+1229|YSTROOM|Strong fire in the water.
+1230|CANDIA|Many fish and birds.
+1230|YSTROOM|Drizzle and squalls. Saw scissor-birds.
+1231|CANDIA|Caught 2 large fish, one of 85 and one of 95.
+1231|YSTROOM|Many fish by the ship. Saw a scissor-bird. 5 unfit. Half a month's rations. Set up the rigging.
+0729|SEAHORSE|10 p.m.: saw several pieces of ice.
+0730|SEAHORSE|At midnight, several isles of ice.
+0731|SEAHORSE|At 2 p.m., 45 isles of ice in sight.
+0801|SEAHORSE|3 a.m.: tacked away from a body of ice.
+0223|GUARDIAN|[Safe in Table Bay. On 12 April a gale drove her ashore there, and she never sailed again.]

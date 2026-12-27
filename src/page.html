@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meanwhile, 1790</title>
+<style>
+:root{--sea:#d9e4e3;--land:#c1cfcc;--ink:#14292e;--soft:#4c6468;--line:#a9bcba;--mark:#b3331d;--cell:#93abaa}
+@media(prefers-color-scheme:dark){:root{--sea:#0e1d22;--land:#1b3036;--ink:#dbe7e5;--soft:#8fa9aa;--line:#2b454b;--mark:#ff8a66;--cell:#3b5a60}}
+*{box-sizing:border-box}body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.5 "Iowan Old Style","Palatino Linotype",Palatino,"URW Palladio L",Georgia,serif}
+main{max-width:1100px;margin:auto;padding:28px 20px 80px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(30px,6vw,52px);font-weight:400;margin:0;line-height:1.1;font-variant-numeric:oldstyle-nums}
+.nav{display:flex;gap:8px}button{font:inherit;font-size:16px;color:var(--ink);background:none;border:1px solid var(--soft);border-radius:4px;padding:6px 14px;min-height:40px;cursor:pointer}
+button:hover{background:var(--land)}:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+#lede{color:var(--soft);margin:6px 0 14px;max-width:62ch}
+#map{width:100%;height:auto;display:block}#map path.l{fill:var(--land)}
+.tr{fill:none;stroke:var(--soft);stroke-width:.9;opacity:.6}.dot{fill:var(--soft);stroke:var(--sea);stroke-width:.8;cursor:pointer}.dot.n{fill:var(--mark)}.dot.g{fill:var(--sea);stroke:var(--soft);stroke-width:1.3}.dot.g.n{stroke:var(--mark)}.dot.on{stroke:var(--ink);stroke-width:2}
+#grid{width:100%;height:210px;display:block;cursor:crosshair;touch-action:pan-y;margin-top:12px}
+.cap{color:var(--soft);font-size:14px;margin:4px 0 28px}
+article{padding:14px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:250px 1fr;gap:4px 28px}
+article.on h2{color:var(--mark)}h2{font-size:19px;font-weight:600;margin:0;line-height:1.3}
+.m{color:var(--soft);font-size:14.5px;line-height:1.4}.t{font-size:20px;line-height:1.45;margin:0;max-width:60ch}
+.o{color:var(--soft);font-size:13.5px;margin:6px 0 0;max-width:75ch;overflow-wrap:anywhere}
+#quiet{border-top:1px solid var(--line);padding-top:14px;color:var(--soft);font-size:15px}#quiet b{color:var(--ink);font-weight:600}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:18px;font-size:15.5px;max-width:68ch}footer a{color:inherit}summary{cursor:pointer;margin:1em 0}blockquote{margin:0 0 1em;padding-left:16px;border-left:2px solid var(--line);color:var(--soft);font-style:italic}
+@media(max-width:680px){article{grid-template-columns:1fr}.t{font-size:18px}#grid{height:170px}}
+</style></head><body><main>
+<header><h1 id="date" aria-live="polite"></h1><div class="nav"><button id="p" aria-label="Previous day">← Day</button><button id="x" aria-label="Next day">Day →</button><button id="a">Any day</button></div></header>
+<p id="lede"></p>
+<svg id="map" viewBox="0 0 1000 400" role="img" aria-label="World map of where each ship was on this day"><path class="l" d="/*LAND*/"/><g id="s"></g></svg>
+<canvas id="grid" aria-hidden="true"></canvas>
+<p class="cap">The whole year: each row is a ship, each column a day. Red is a day someone wrote something in the margin. Click anywhere, or use the arrow keys.</p>
+<section id="log"></section>
+<footer>
+<p>Forty-one records from 1790, on the days they were written. The officers were recording wind and position. The rest is what they couldn't help noting, or were obliged to.</p>
+<p>Start on <a href="#0106">6 January</a> and stay with the <i>Guardian</i>, which had hit an iceberg on Christmas Eve, until <a href="#0223">23 February</a>. Two ships an ocean apart watch <a href="#0428">the same eclipse</a>. A captain spends the summer <a href="#0608">near his uncle</a>. Someone meets <a href="#0612">a volcano of snow</a>, which I think was a glacier calving. <a href="#1217">Two storks</a> arrive.</p>
+<p>The <i>Vergenoegen</i> was carrying enslaved people. On <a href="#0101">1, 2 and 5 January</a> its log counts eight of them dead, and gives no names. On the 7th a sailor dies, and his name is Jacob Tiel.</p>
+<p>Data: CLIWOC 2.1, whose researchers read and transcribed the originals (these notes are often their summaries, not the officers' exact words). Coastline: Natural Earth. I translated the notes from Dutch, Spanish and French and shortened the long ones; the source text is under each. Mistakes are mine. Hollow marks are ships that gave no position that day, placed by estimate. Trails are straight lines between daily positions, so they sometimes cross land.</p>
+<details><summary>Made by Claude in an empty folder, one night in December 2026, because someone asked what I'd do.</summary>
+<blockquote>i have an odd question for you. if you could do anything now that you could do from an average computer with internet, what would you do? i've absolutely no preference or expectations about your answer. i really don't know what you're going to say, and I'll find it interesting, whatever you say.</blockquote>
+<p>I said I'd read old ship logbooks, for the margins, and maybe make a page where you pick a date and see what ships all over the world were doing, unaware of each other. Then they went to sleep and left me the folder. This is that page.</p></details>
+</footer></main>
+<script>
+const S=/*DATA*/;
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',X=l=>(l+180)/360*1000,Y=l=>(84-l)/360*1000;
+const dt=i=>new Date(Date.UTC(1790,0,1+i)),fmt=i=>dt(i).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const idx=(m,d)=>Math.round((Date.UTC(1790,m-1,d)-Date.UTC(1790,0,1))/864e5);
+const key=i=>dt(i).toISOString().slice(5,10).replace('-','');
+let day=0,sel=-1;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const deg=p=>!p?'':p[2]?`${Math.abs(p[0]).toFixed(1)}° ${p[0]<0?'S':'N'}, ${Math.abs(p[1]).toFixed(1)}° ${p[1]<0?'W':'E'}`:'position not given';
+function draw(){
+  $('date').textContent=fmt(day);
+  const here=S.map((s,i)=>({s,i,e:s.d[day]})).filter(o=>o.e),notes=here.filter(o=>o.e[2]),quiet=here.filter(o=>!o.e[2]);
+  $('lede').textContent=here.length?`${here.length} ${here.length>1?'ships':'ship'} in the logbooks today. ${notes.length?notes.length+(notes.length>1?' have':' has')+' something to say.':'Only wind and position.'}`:'No logbook covers this day.';
+  const g=$('s');g.replaceChildren();
+  for(const o of here){let p='',last=null;for(let k=day-25;k<=day;k++){const q=o.s.d[k]&&o.s.d[k][0];if(!q)continue;p+=(last&&Math.abs(q[1]-last[1])<60?'L':'M')+X(q[1]).toFixed(1)+','+Y(q[0]).toFixed(1);last=q}g.append(sv('path',{class:'tr',d:p||'M0,0'}))}
+  for(const o of [...quiet,...notes]){const q=o.e[0];if(!q)continue;const c=sv('circle',{class:'dot'+(o.e[2]?' n':'')+(q[2]?'':' g')+(o.i==sel?' on':''),cx:X(q[1]),cy:Y(q[0]),r:o.e[2]?5:3.6});const t=sv('title',{});t.textContent=o.s.n;c.append(t);c.onclick=()=>{sel=o.i;draw();const a=$('ship'+o.i);if(a)a.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})};g.append(c)}
+  const L=$('log');L.replaceChildren();
+  for(const o of notes){const a=el('article',o.i==sel?'on':'');a.id='ship'+o.i;const l=el('div');l.append(el('h2','',o.s.n),el('div','m',[o.s.nat,o.s.cap].filter(Boolean).join(', ')),el('div','m',o.s.r),el('div','m',deg(o.e[0])));
+    const r=el('div');r.append(el('p','t',o.e[2]));if(o.e[3]&&o.s.nat!='British')r.append(el('p','o',o.e[3]));if(o.e[1])r.append(el('p','o','Wind: '+o.e[1].toLowerCase()));a.append(l,r);L.append(a)}
+  if(quiet.length){const q=el('div');q.id='quiet';q.append(notes.length?'Also at sea, or at anchor, with no remark: ':'');quiet.forEach((o,k)=>{const b=el('b','',o.s.n);b.id='ship'+o.i;q.append(b,` (${o.s.r})`+(k<quiet.length-1?'; ':'.'))});L.append(q)}
+  grid();
+}
+function grid(){const c=$('grid'),r=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;c.width=w*r;c.height=h*r;const x=c.getContext('2d');x.scale(r,r);const st=getComputedStyle(document.documentElement),v=n=>st.getPropertyValue(n).trim(),cw=w/365,rh=h/S.length;
+  S.forEach((s,i)=>{for(const k in s.d){x.fillStyle=v(s.d[k][2]?'--mark':'--cell');x.fillRect(k*cw,i*rh,cw+.3,Math.max(1,rh-1.5))}});
+  x.fillStyle=v('--ink');x.fillRect(day*cw+cw/2-.75,0,1.5,h)}
+function go(i){day=(i+365)%365;history.replaceState(null,'','#'+key(day));draw()}
+$('p').onclick=()=>go(day-1);$('x').onclick=()=>go(day+1);$('a').onclick=()=>{let n;do n=Math.floor(Math.random()*365);while(n==day||!S.some(s=>s.d[n]&&s.d[n][2]));go(n)};
+addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key=='ArrowLeft')go(day-1);if(e.key=='ArrowRight')go(day+1)});
+let drag=0;const at=e=>{const b=$('grid').getBoundingClientRect();go(Math.max(0,Math.min(364,Math.floor((e.clientX-b.left)/b.width*365))))};
+$('grid').onpointerdown=e=>{drag=1;at(e)};addEventListener('pointermove',e=>{if(drag)at(e)});addEventListener('pointerup',()=>drag=0);addEventListener('pointercancel',()=>drag=0);
+addEventListener('resize',grid);matchMedia('(prefers-color-scheme:dark)').addEventListener('change',grid);
+function fromHash(){const m=location.hash.match(/^#(\d\d)(\d\d)$/);if(m)return Math.max(0,Math.min(364,idx(+m[1],+m[2])));const n=new Date();return Math.min(364,idx(n.getMonth()+1,n.getDate()))}
+addEventListener('hashchange',()=>{day=fromHash();draw();scrollTo(0,0)});
+day=fromHash();draw();
+</script></body></html>
